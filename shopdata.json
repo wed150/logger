@@ -1,0 +1,180 @@
+
+  "Sell": [
+    {
+      "name": "小麦",
+      "type": "exam",
+      "image": "textures/items/wheat.png",
+      "data": {
+        "type": "minecraft:wheat",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 5
+      }
+    },
+    {
+      "name": "小麦种子",
+      "type": "exam",
+      "image": "",
+      "data": {
+        "type": "minecraft:wheat_seeds",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 1
+      }
+    },
+    {
+      "name": "胡萝卜",
+      "type": "exam",
+      "image": "textures/items/carrot.png",
+      "data": {
+        "type": "minecraft:carrot",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 3
+      }
+    },
+    {
+      "name": "马铃薯",
+      "type": "exam",
+      "image": "textures/items/potato.png",
+      "data": {
+        "type": "minecraft:potato",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 3
+      }
+    },
+    {
+      "name": "西瓜块",
+      "type": "exam",
+      "image": "textures/items/melon.png",
+      "data": {
+        "type": "minecraft:melon",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 15
+      }
+    },
+    {
+      "name": "西瓜片",
+      "type": "exam",
+      "image": "textures/items/melon.png",
+      "data": {
+        "type": "minecraft:melon_slice",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 3
+      }
+    },
+    {
+      "name": "南瓜",
+      "type": "exam",
+      "image": "",
+      "data": {
+        "type": "minecraft:pumpkin",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 8
+      }
+    },
+    {
+      "name": "甘蔗",
+      "type": "exam",
+      "image": "",
+      "data": {
+        "type": "minecraft:sugar_cane",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 5
+      }
+    },
+    {
+      "name": "甜菜根",
+      "type": "exam",
+      "image": "textures/items/beetroot.png",
+      "data": {
+        "type": "minecraft:beetroot",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 3
+      }
+    },
+    {
+      "name": "甜菜种子",
+      "type": "exam",
+      "image": "",
+      "data": {
+        "type": "minecraft:beetroot_seeds",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 1
+      }
+    },
+    {
+      "name": "苹果",
+      "type": "exam",
+      "image": "textures/items/apple.png",
+      "data": {
+        "type": "minecraft:apple",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 10
+      }
+    },
+    {
+      "name": "鳕鱼",
+      "type": "exam",
+      "image": "",
+      "data": {
+        "type": "minecraft:cod",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 5
+      }
+    },
+    {
+      "name": "鲑鱼",
+      "type": "exam",
+      "image": "",
+      "data": {
+        "type": "minecraft:salmon",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 5
+      }
+    },
+    {
+      "name": "河豚",
+      "type": "exam",
+      "image": "",
+      "data": {
+        "type": "minecraft:pufferfish",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 8
+      }
+    },
+    {
+      "name": "热带鱼",
+      "type": "exam",
+      "image": "",
+      "data": {
+        "type": "minecraft:tropical_fish",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 10
+      }
+    },
+    {
+      "name": "腐肉",
+      "type": "exam",
+      "image": "",
+      "data": {
+        "type": "minecraft:rotten_flesh",
+        "aux": 0,
+        "remark": "<Null>",
+        "money": 2
+      }
+    }
+  ]
+}

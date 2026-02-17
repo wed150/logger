@@ -2,32 +2,25 @@
 
 #include "ll/api/mod/NativeMod.h"
 
+#include <ixwebsocket/IXWebSocketServer.h>
+
 namespace my_mod {
 
-class MyMod {
 
+class MyMod {
 public:
     static MyMod& getInstance();
 
-    MyMod() : mSelf(*ll::mod::NativeMod::current()) {}
+    MyMod() : mSelf(*ll::mod::NativeMod::current()), server(8008, "127.0.0.1") {}
 
     [[nodiscard]] ll::mod::NativeMod& getSelf() const { return mSelf; }
 
-    /// @return True if the mod is loaded successfully.
     bool load();
-
-    /// @return True if the mod is enabled successfully.
     bool enable();
-
-    /// @return True if the mod is disabled successfully.
     bool disable();
-
-    // TODO: Implement this method if you need to unload the mod.
-    // /// @return True if the mod is unloaded successfully.
-    // bool unload();
-
 private:
     ll::mod::NativeMod& mSelf;
+    ix::WebSocketServer server; // 使用圆括号初始化
 };
-
-} // namespace my_mod
+};
+// namespace my_mod
