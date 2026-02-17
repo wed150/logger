@@ -10,7 +10,6 @@ jobs:
       matrix:
         target_type:
           - server
-          - client
     steps:
       - uses: actions/checkout@v6
 
@@ -30,7 +29,7 @@ jobs:
           xmake repo -u
 
       - run: |
-          xmake f -a x64 -m release -p windows -v --target_type="server" -y
+          xmake f -a x64 -m release -p windows -v --target_type=${{ matrix.target_type }} -y
 
       - run: |
           xmake -v -y
